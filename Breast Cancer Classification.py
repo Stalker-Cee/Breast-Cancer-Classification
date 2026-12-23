@@ -8,7 +8,7 @@ from sklearn.preprocessing import StandardScaler
 from sklearn.metrics import classification_report,confusion_matrix,ConfusionMatrixDisplay,accuracy_score
 from sklearn.model_selection import train_test_split
 
-data=pd.read_csv("Downloads\\data-selected-columns.csv")
+data=pd.read_csv("File's name")
 data=data.drop(columns="id")
 
 X=data[['radius_mean', 'texture_mean', 'perimeter_mean', 'area_mean', 'smoothness_mean', 'compactness_mean', 'concavity_mean', 'concave points_mean']]
